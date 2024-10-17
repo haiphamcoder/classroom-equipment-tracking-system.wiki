@@ -4,9 +4,6 @@
 
 # Tài liệu nghiệp vụ
 
----
-
-[[_TOC_]]
-
----
+> [!NOTE]
+> Body
 
